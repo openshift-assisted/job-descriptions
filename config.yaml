@@ -1,0 +1,8 @@
+- repository: https://github.com/openshift/assisted-service
+  descriptions_doc: https://github.com/openshift/assisted-test-infra/docs/job-descriptions.md
+- repository: https://github.com/openshift/assisted-installer
+  descriptions_doc: https://github.com/openshift/assisted-test-infra/docs/job-descriptions.md
+- repository: https://github.com/openshift/assisted-installer-agent
+  descriptions_doc: https://github.com/openshift/assisted-test-infra/docs/job-descriptions.md
+- repository: https://github.com/openshift/assisted-image-service
+  descriptions_doc: https://github.com/openshift/assisted-test-infra/docs/job-descriptions.md
